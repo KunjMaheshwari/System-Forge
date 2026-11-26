@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Backend (Maven / Java / Local DB)
+backend/target/
+backend/.data/
+backend/*.log
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

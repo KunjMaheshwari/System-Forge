@@ -1,0 +1,671 @@
+{
+  "routeChecks": [
+    {
+      "vp": "1440",
+      "route": "/",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/roadmap",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/fundamentals",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/fundamentals/consistent-hashing",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/fundamentals/networking-http-tcp-dns-tls",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/hld",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/hld/url-shortener",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/lld",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/lld/elevator-system",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/patterns",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/patterns/strategy",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/playground",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/simulations",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/code-lab",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/questions",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/questions/global-rate-limiter-1m-rps",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/companies",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/companies/google",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/analytics",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1440",
+      "route": "/settings",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/roadmap",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/fundamentals",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/fundamentals/consistent-hashing",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/fundamentals/networking-http-tcp-dns-tls",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/hld",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/hld/url-shortener",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/lld",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/lld/elevator-system",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/patterns",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/patterns/strategy",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/playground",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/simulations",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/code-lab",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/questions",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/questions/global-rate-limiter-1m-rps",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/companies",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/companies/google",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/analytics",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "1280",
+      "route": "/settings",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/roadmap",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/fundamentals",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/fundamentals/consistent-hashing",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/fundamentals/networking-http-tcp-dns-tls",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/hld",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/hld/url-shortener",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/lld",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/lld/elevator-system",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/patterns",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/patterns/strategy",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/playground",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/simulations",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/code-lab",
+      "status": 200,
+      "overflowPx": 3,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/questions",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/questions/global-rate-limiter-1m-rps",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/companies",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/companies/google",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/analytics",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "768",
+      "route": "/settings",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/roadmap",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/fundamentals",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/fundamentals/consistent-hashing",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/fundamentals/networking-http-tcp-dns-tls",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/hld",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/hld/url-shortener",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/lld",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/lld/elevator-system",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/patterns",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/patterns/strategy",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/playground",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/simulations",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/code-lab",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/questions",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/questions/global-rate-limiter-1m-rps",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/companies",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/companies/google",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/analytics",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "vp": "375",
+      "route": "/settings",
+      "status": 200,
+      "overflowPx": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ],
+  "e2eTests": [
+    {
+      "name": "Unknown slug returns proper 404",
+      "passed": true,
+      "detail": "Dynamic route /hld/non-existent-blueprint returned HTTP 404."
+    },
+    {
+      "name": "Consistent Hashing Real Murmur3 Ring & Rack-Aware Replicas",
+      "passed": true,
+      "detail": "Real 600-token Murmur3 ring + RF=3 rack-aware replica placement verified."
+    },
+    {
+      "name": "Architecture Playground Templates, Add Component, LLD/UML & Simulation",
+      "passed": true,
+      "detail": "Templates, Add Component, LLD/UML diagram, and M/M/1 Simulation all verified."
+    },
+    {
+      "name": "Java Code Lab Real Backend Compilation & Execution",
+      "passed": true,
+      "detail": "Real Java 21 compilation & execution via Spring Boot POST /api/v1/code/execute succeeded."
+    },
+    {
+      "name": "Full-Stack Auth Registration, Progress & Bookmark Persistence",
+      "passed": true,
+      "detail": "Registered architect_1795690932438@systemforge.dev via HttpOnly JWT cookie and verified progress + bookmark persistence across reload."
+    }
+  ]
+}

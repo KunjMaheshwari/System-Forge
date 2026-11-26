@@ -1,0 +1,30 @@
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+systemforge:
+  cors:
+    allowed-origins: ${CORS_ORIGINS:https://systemforge.example.com}
+  jwt:
+    secret: ${JWT_SECRET}
+    cookie-secure: true
+    cookie-domain: ${JWT_COOKIE_DOMAIN:.systemforge.example.com}
+    cookie-same-site: Lax
+  ratelimit:
+    auth-per-minute: ${RATELIMIT_AUTH_PER_MIN:10}
+    code-per-minute: ${RATELIMIT_CODE_PER_MIN:10}
+  execution:
+    mode: ${CODE_EXECUTION_MODE:disabled}
